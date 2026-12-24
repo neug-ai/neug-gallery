@@ -1,40 +1,66 @@
-# 在 iPhone 上使用 NeuG Gallery
+# Run NeuG Gallery on iOS
 
-iOS 版用 Apple 的 PhotoKit 读取你允许访问的系统照片。Android 和 iOS 共用人物图集、人物分组、探索、描述检索和数据库代码。iOS 使用苹果地图选点，通过系统相册修改拍摄时间和坐标。原图的文件内容和系统相册显示的信息可能不同。
+NeuG Gallery uses Apple PhotoKit to read the photos you allow it to access. The Android and iOS apps share the code for face grouping, people albums, Explore, caption search, and database access. On iOS, you can pick a place on Apple Maps and save changes to dates and coordinates in the system photo library. The metadata in the original file may differ from the values shown in Photos.
 
-## 运行模拟器
+## Start an iPhone simulator
 
-在 Apple Silicon Mac 上安装完整的 Xcode、iOS 模拟器运行时和 CocoaPods。按照[项目首页](../README.md)安装 SDK。在仓库根目录执行以下命令，把示例路径换成本机照片的路径。
+Use an Apple silicon Mac with Xcode, an iOS Simulator runtime, and CocoaPods. Follow the [project setup instructions](../README.md#set-up-the-project) to install Flutter dependencies and the NeuG SDK.
+
+From the repository root, run the following command. Replace the sample paths with photos on your Mac.
 
 ```sh
 bash scripts/run_ios_simulator.sh '/path/to/group.jpg' '/path/to/lighthouse.jpg'
 ```
 
-脚本优先复用已启动的 iPhone 模拟器。下次不传图片路径，就不会重复导入。要指定模拟器，可从 `xcrun simctl list devices available` 中复制设备名称后面的长编号，再设置 `IOS_SIMULATOR_UDID`。
-
-已有运行中的模拟器时，也可以手动运行。把下面的设备编号换成 `./flutterw devices` 列出的 iPhone 编号。如果不使用云端聊天，请去掉最后的配置参数。
+The script looks for a running iPhone simulator first. If necessary, it starts an available simulator or creates one. It imports the files into the simulator's Photos library and launches NeuG Gallery. On subsequent runs, omit the file paths to avoid importing duplicates.
 
 ```sh
-./flutterw run -t lib/main_china.dart -d '设备编号' --dart-define-from-file=.env
+bash scripts/run_ios_simulator.sh
 ```
 
-首次构建时 Xcode 会按 [GalleryVision 的配置](../ios/GalleryVision/Package.swift) 下载指定版本的 OpenCV 并校验。离线构建时可先下载配置中的 zip，核对 SHA-256，再把解压出的 `opencv2.xcframework` 放进 `ios/GalleryVision/`。人脸模型来自仓库内的 [face_models](../android/app/src/china/assets/face_models/) 目录，两端读取相同的文件。
+## Run on a specific device
 
-## 验证功能
+To select a simulator, run `xcrun simctl list devices available`. Copy the long identifier in parentheses after the name of the iPhone you want to use. Replace `SIMULATOR_ID` below with that identifier.
 
-- 初次启动时选择允许访问的照片。授权范围改变后，切回应用会刷新。只在 iCloud 上、还没有下载到手机的原图可能无法分析。请先用系统「照片」把它下载到本机。
-- 在「图集」里扫描人脸，给同框的两个人分别命名。在「探索」里点筛选按钮，输入两个人名，用逗号分开。只出现一次的人脸也会在 iOS 图集中显示。
-- 在照片详情里保存标签和描述。例如写入“海边的红色灯塔”，重新打开应用，再到「照片」页点放大镜，搜索“灯塔”。
-- 长按照片可多选，然后批量修改拍摄时间、地点或删除。地点菜单可选地图上的位置，也可以直接复制其他照片的坐标。删除后请在系统「照片」的「最近删除」中恢复。修改会影响系统照片库，建议只用测试图片操作。
+```sh
+IOS_SIMULATOR_UDID=SIMULATOR_ID bash scripts/run_ios_simulator.sh
+```
 
-如果照片有坐标却搜不到地点，可点「照片」页右上角的地图图标，确认启用备用地点查询。Apple 无法返回地名时，应用会将相应坐标交给 Photon 查询。再次点击该图标即可关闭，重启应用后也会恢复关闭状态。地名以实际行政区为准，例如波特兰角灯塔位于 Cape Elizabeth。
+If the simulator is already running, you can also start the app directly with Flutter. Run `./flutterw devices` and replace `DEVICE_ID` with the ID in the iPhone's row.
 
-## 自动测试
+```sh
+./flutterw run -t lib/main_china.dart -d DEVICE_ID
+```
 
-以下命令会创建一台临时模拟器并导入指定照片。请至少提供一张正脸清楚的双人照。测试会给两个人物命名，写入标签和描述，重开数据库，验证同框查询、权限过滤和中文全文检索，再操作「图集」和「探索」页面。测试结束会删除这台临时模拟器。
+For optional cloud chat, [configure your credentials](../README.md#data-and-optional-services) and append `--dart-define-from-file=.env` to the Flutter command. To install the app on a physical iPhone, select your signing team for the Runner target in Xcode.
+
+## Native dependencies
+
+On the first build, Xcode downloads OpenCV and verifies the checksum specified in [GalleryVision's package manifest](../ios/GalleryVision/Package.swift). To prepare OpenCV for an offline build, download the ZIP linked in that file, verify its SHA-256 checksum, and extract `opencv2.xcframework` into `ios/GalleryVision/`.
+
+Both platforms use the same [bundled face models](../android/app/src/china/assets/face_models/SOURCES.md).
+
+## Check the main features
+
+- **Photo access.** Choose which photos to share with the app. After changing the permission in Settings, return to the app to refresh the library. If an original exists only in iCloud, download it in Photos before running local analysis.
+- **People.** In the middle tab, scan faces and name two people who appear together. In Explore, tap the filter icon and enter both names separated by a comma. The results should contain only photos of both people. The iOS people view also shows groups with a single face.
+- **Captions.** Save a tag and the caption `A red lighthouse by the sea` in a photo's details. Reopen the app, tap the magnifying glass in the Photos tab, and search for `lighthouse`.
+- **Batch edits.** Long-press a photo to start selecting multiple items. You can change the capture time, pick a location on the map, copy coordinates from another photo, or delete selected items. These actions affect the system library. Use test photos and recover deleted items from **Recently Deleted** in Photos if needed.
+
+## Troubleshoot place searches
+
+A photo can have GPS coordinates even when Apple returns no place name. Tap the map icon in the Photos tab and confirm that you want to enable the fallback lookup. When Apple cannot resolve a place, the app sends the coordinates to Photon. Tap the icon again to turn this off. The setting also resets when you restart the app.
+
+Try the municipality in the returned address. For example, Portland Head Light is in Cape Elizabeth, Maine.
+
+## Run the integration test
+
+Provide at least one group photo with two clearly visible faces. Add individual portraits to check that the search excludes photos of either person alone.
 
 ```sh
 bash scripts/test_ios_gallery.sh '/path/to/group.jpg' '/path/to/portrait.jpg'
 ```
 
-测试程序不使用云端模型。要再次运行普通版，请重新执行 `bash scripts/run_ios_simulator.sh`。真机安装还需要在 Xcode 的 Runner 目标中选择自己的签名团队。
+The script creates a temporary simulator, imports the photos, and grants photo access. The test names two people, saves a tag and a caption, and reopens the database. It checks that the two-person search returns the exact intersection of their photos, that restricted photos stay hidden, and that Chinese full-text search works. It also exercises the Library and Explore screens.
+
+The test runs without a cloud model or API key. The script deletes its temporary simulator when it exits. Run `bash scripts/run_ios_simulator.sh` to return to the regular app.

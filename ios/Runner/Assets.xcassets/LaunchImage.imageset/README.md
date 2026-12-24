@@ -1,3 +1,3 @@
-# 启动画面资源
+# Launch images
 
-打开 `ios/Runner.xcworkspace`，在 `Runner/Assets.xcassets` 中可替换这里的启动图。
+Open `ios/Runner.xcworkspace` in Xcode. Select `Runner/Assets.xcassets` and replace the images in the `LaunchImage` set.

@@ -7,7 +7,7 @@ version=0.4.1
 archive="neug-dart-sdk-$version-mobile.tar.gz"
 digest=a0968779bddbdbde84954c2f71ea3ab8d1c35c2a61d518646717177fb015a3e7
 if [[ -e "$target" || -L "$target" ]]; then
-  echo "已存在 $target，保留现有目录。请检查其中的 pubspec.yaml 和 native/。"
+  echo "Keeping the existing directory at $target. Check that it contains pubspec.yaml and native/."
   exit 0
 fi
 temp="$(mktemp -d "$root/../.gallery-sdk.XXXXXXXX")"
@@ -26,4 +26,4 @@ test -f "$sdk/native/android_arm64/libneug.so"
 test -f "$sdk/native/ios_arm64_device/libneug.dylib"
 test -f "$sdk/native/ios_arm64_simulator/libneug.dylib"
 mv "$sdk" "$target"
-echo "NeuG Dart SDK $version 已准备好。"
+echo "NeuG Dart SDK $version is ready."

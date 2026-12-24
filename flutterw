@@ -8,5 +8,5 @@ elif [[ -x "$root/.flutter/bin/flutter" ]]; then
 elif command -v flutter >/dev/null; then
   exec flutter "$@"
 fi
-echo "请安装 Flutter 并设置 FLUTTER_ROOT 或将 flutter 加入 PATH。" >&2
+echo "Install Flutter and set FLUTTER_ROOT or add flutter to your PATH." >&2
 exit 1

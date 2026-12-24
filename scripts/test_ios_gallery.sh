@@ -3,11 +3,11 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 if [[ $# -lt 1 ]]; then
-  echo "用法：bash scripts/test_ios_gallery.sh 合影.jpg [其他照片.jpg ...]" >&2
+  echo "Usage: bash scripts/test_ios_gallery.sh group.jpg [other-photo.jpg ...]" >&2
   exit 1
 fi
 for photo in "$@"; do
-  [[ -f "$photo" ]] || { echo "找不到照片：$photo" >&2; exit 1; }
+  [[ -f "$photo" ]] || { echo "Photo not found: $photo" >&2; exit 1; }
 done
 ./flutterw build ios --debug --simulator --dart-define=GALLERY_TEST_LIBRARY=true -t test_driver/ios_gallery.dart
 udid="$(python3 - <<'PY'
@@ -21,7 +21,7 @@ for runtime in sorted(runtimes, key=lambda r: [int(part) for part in r['version'
         subprocess.run(['xcrun','simctl','create','NeuG Gallery Test',phone,runtime['identifier']], check=True)
         break
 else:
-    raise SystemExit('请先在 Xcode 中安装 iOS 模拟器。')
+    raise SystemExit('Install an iOS Simulator runtime in Xcode first.')
 PY
 )"
 [[ "$udid" =~ ^[0-9a-fA-F-]{36}$ ]] || exit 1
@@ -42,5 +42,5 @@ for i in {1..60}; do
   fi
   sleep 1
 done
-echo '等待 Flutter 测试服务超时。' >&2
+echo 'Timed out waiting for the Flutter test service.' >&2
 exit 1

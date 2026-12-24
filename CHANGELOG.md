@@ -1,10 +1,10 @@
-# NeuG Gallery 变更记录
+# NeuG Gallery changelog
 
-首个公开版本在 Aves 的基础上接入了 NeuG 和 Dart SDK，增加了 iOS 系统相册支持、人物分组、合照筛选和照片描述全文检索。
+The first public version builds on Aves and integrates NeuG through the Dart SDK. It adds support for the iOS photo library, face grouping, searches for people appearing together, and full-text caption search.
 
-## Aves 上游版本记录
+## Upstream Aves history
 
-以下沿用 [Aves 原项目的变更记录](https://github.com/deckerst/aves/blob/db3e15bbc13026074359b5bbdc291fed45c44498/CHANGELOG.md)，版本号属于 Aves。
+The entries below come from the [Aves changelog](https://github.com/deckerst/aves/blob/db3e15bbc13026074359b5bbdc291fed45c44498/CHANGELOG.md). Their version numbers refer to Aves.
 
 ## <a id="unreleased"></a>[Unreleased]
 

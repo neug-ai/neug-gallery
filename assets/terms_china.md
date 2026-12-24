@@ -8,25 +8,25 @@ The app is designed for legal, authorized and acceptable purposes.
 
 The app is released “as-is”, without any warranty, responsibility or liability. Use of the app is at your own risk.
 
-## 数据使用说明
+## How the app uses your data
 
-人脸识别由你主动启动。照片中的人脸特征、人物名称、头像和照片描述保存在应用本地。清除人物索引不会删除系统相册中的照片。自动打标签首次需要下载模型。文字描述和标签也可以手动填写。
+You decide when to start a face scan. The app stores face features, names, profile thumbnails, and photo descriptions locally. Clearing the face index leaves the original photos in your system library. Automatic tagging requires a model download on first use. You can also enter tags and descriptions manually.
 
-使用地点搜索和地址解析时，应用可能把搜索词或坐标发送给高德、Photon 或 Apple 地图服务。只有你选择使用当前位置时，应用才会请求定位权限。
-
-使用联网问答前，应用会请求你的确认。服务提供方会收到提问、对话上下文和匹配照片的摘要，包括人物名称、城市、拍摄日期、标签、描述和本地编号。视觉事件分析和视频生成需要另行确认，会发送选中照片的缩略图，可能产生费用。你可以只使用本地的人物、标签和描述搜索。
+You can search locally by person, tag, or caption without using a cloud service.
 
 ## Privacy Policy
 
 The app does not upload your original photos or videos. Face recognition and its index stay on your device.
 
-When you send a question in Explore, the app sends that question to the configured Qwen-compatible model service. If the model requests a local search, the app also sends a limited summary of matching photos (city, capture date, person names or local person numbers, tags, descriptions, and local photo IDs) so the model can answer. Text chat does not send photo files or device file paths. After separate confirmation, visual event analysis and video generation send thumbnails to the configured service. The service provider processes these requests under its own terms.
+Before you use online chat in Explore, the app asks for confirmation. It sends your question and conversation context to the configured Qwen-compatible model service. If the model requests a local search, the app also sends a summary of matching photos. This summary can include cities, capture dates, names or local person IDs, tags, descriptions, and local photo IDs. Text chat excludes photo files and device file paths.
 
-When you use map search, the map picker, or an Explore city query that needs an uncached city, the selected or photo coordinates may be sent to AMap, Photon or Apple for reverse geocoding. Location permission is requested only when you tap “Use current location”.
+Visual event analysis and video generation each require separate confirmation before the app sends thumbnails of selected photos to the service. The provider processes requests under its own terms and may charge for them.
 
-__Optionally, with your consent, the app accesses the inventory of installed apps__ to improve album display.
+Map searches, location selection, and address lookups may send search terms or coordinates to AMap, Photon, or Apple. The app requests location permission only when you choose “Use current location”.
 
-The China build does not include Google Mobile Services, Google Maps, Firebase or Crashlytics, and it does not upload error diagnostics.
+With your consent, the app can access the list of installed apps to improve album display.
+
+The `china` build does not include Google Mobile Services, Google Maps, Firebase, or Crashlytics. It does not upload error diagnostics.
 
 ## Open-source project
 
