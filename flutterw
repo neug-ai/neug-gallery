@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root="$(cd "$(dirname "$0")" && pwd)"
+if [[ -n "${FLUTTER_ROOT:-}" ]]; then
+  exec "$FLUTTER_ROOT/bin/flutter" "$@"
+elif [[ -x "$root/.flutter/bin/flutter" ]]; then
+  exec "$root/.flutter/bin/flutter" "$@"
+elif command -v flutter >/dev/null; then
+  exec flutter "$@"
+fi
+echo "请安装 Flutter 并设置 FLUTTER_ROOT 或将 flutter 加入 PATH。" >&2
+exit 1

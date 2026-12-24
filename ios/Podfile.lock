@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - streams_channel (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - streams_channel (from `.symlinks/plugins/streams_channel/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  streams_channel:
+    :path: ".symlinks/plugins/streams_channel/ios"
+
+SPEC CHECKSUMS:
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  streams_channel: 162f143826a495524009834a038d733265fbf363
+
+PODFILE CHECKSUM: 3ba3a73b1b12adcf321a227a745625fe0888cc82
+
+COCOAPODS: 1.17.0

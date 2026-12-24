@@ -1,0 +1,256 @@
+World Atlas · https://github.com/topojson/world-atlas
+
+Copyright 2013-2019 Michael Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+Flutter · https://github.com/flutter/flutter
+
+Copyright 2014 The Flutter Authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+      copyright notice, this list of conditions and the following
+      disclaimer in the documentation and/or other materials provided
+      with the distribution.
+    * Neither the name of Google Inc. nor the names of its
+      contributors may be used to endorse or promote products derived
+      from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+draggable_scrollbar · https://pub.dev/packages/draggable_scrollbar/versions/0.0.4
+
+The MIT License (MIT)
+Copyright (c) 2018 Draggable Scrollbar Authors
+
+Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Software,
+and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+photo_view · https://pub.dev/packages/photo_view/versions/0.9.2
+
+Copyright 2018 Renan C. Araújo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+flutter_highlight · https://pub.dev/packages/flutter_highlight/versions/0.7.0
+
+MIT License
+
+Copyright (c) 2019 Rongjian Zhang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+NeuG Dart SDK 0.4.1 · https://github.com/neug-ai/neug-dart
+
+GraphScope
+Copyright 2020 Alibaba Group Holding Limited.
+
+--------------------------------------------------------------------------------
+Package Title: csv-parser (5.3.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2017-2026 Vincent La
+https://github.com/vincentlaucsb/csv-parser
+
+--------------------------------------------------------------------------------
+Package Title: allure-pytest (2.14.1)
+--------------------------------------------------------------------------------
+
+which is available under license(s): Apache-2.0
+
+--------------------------------------------------------------------------------
+Package Title: black (23.3.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2018 Łukasz Langa
+
+--------------------------------------------------------------------------------
+Package Title: cibuildwheel (2.0.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): BSD-2-Clause
+Copyright (c) 2017-2019, Joe Rickerby and contributors. All rights reserved.
+
+--------------------------------------------------------------------------------
+Package Title: click (8.0.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): BSD-3-Clause
+Copyright 2014 Pallets
+
+--------------------------------------------------------------------------------
+Package Title: flake8 (6.0.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (C) 2011-2013 Tarek Ziade <tarek@ziade.org>
+Copyright (C) 2012-2016 Ian Cordasco <graffatcolmingov@gmail.com>
+
+--------------------------------------------------------------------------------
+Package Title: importlib-metadata (5.0.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): Apache-2.0
+
+--------------------------------------------------------------------------------
+Package Title: importlib-resources (6.5.2)
+--------------------------------------------------------------------------------
+
+which is available under license(s): Apache-2.0
+
+--------------------------------------------------------------------------------
+Package Title: isort (5.10.1)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2013 Timothy Edmund Crosley
+
+--------------------------------------------------------------------------------
+Package Title: neo4j (4.4.19)
+--------------------------------------------------------------------------------
+
+which is available under license(s): No licenses found
+
+--------------------------------------------------------------------------------
+Package Title: packaging (24.2)
+--------------------------------------------------------------------------------
+
+which is available under license(s): BSD-3-Clause, Apache-2.0, BSD-2-Clause
+Copyright (c) Donald Stufft and individual contributors.
+
+--------------------------------------------------------------------------------
+Package Title: protobuf (4.25.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): BSD-3-Clause
+Copyright (c) 2008 Google Inc. All rights reserved.
+
+--------------------------------------------------------------------------------
+Package Title: pybind11 (2.9.2)
+--------------------------------------------------------------------------------
+
+which is available under license(s): BSD-3-Clause
+Copyright (c) 2016 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved.
+
+--------------------------------------------------------------------------------
+Package Title: pytest (8.3.5)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2004 Holger Krekel and others
+
+--------------------------------------------------------------------------------
+Package Title: pytest-asyncio (1.0.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): Apache-2.0
+
+--------------------------------------------------------------------------------
+Package Title: pytest-benchmark (5.1.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): BSD-2-Clause
+Copyright (c) 2014-2023, Ionel Cristian Mărieș. All rights reserved.
+
+--------------------------------------------------------------------------------
+Package Title: pytest-html (4.1.1)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MPL-2.0
+
+--------------------------------------------------------------------------------
+Package Title: PyYAML (6.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2017-2021 Ingy döt Net
+Copyright (c) 2006-2016 Kirill Simonov
+
+--------------------------------------------------------------------------------
+Package Title: PyYAML (6.0.2)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2017-2021 Ingy döt Net
+Copyright (c) 2006-2016 Kirill Simonov
+
+--------------------------------------------------------------------------------
+Package Title: requests (2.32.5)
+--------------------------------------------------------------------------------
+
+which is available under license(s): Apache-2.0
+
+--------------------------------------------------------------------------------
+Package Title: setuptools (80.9.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+
+--------------------------------------------------------------------------------
+Package Title: tabulate (0.9.0)
+--------------------------------------------------------------------------------
+
+which is available under license(s): MIT
+Copyright (c) 2011-2020 Sergey Astanin
